@@ -5,6 +5,12 @@
     "count": 5,
     "lastSeen": "2026-11-27T15:59:52.645Z"
   },
+  "ashby:GetYourGuide": {
+    "ats": "ashby",
+    "slug": "GetYourGuide",
+    "count": 1,
+    "lastSeen": "2026-11-29T14:55:43.044Z"
+  },
   "ashby:Kota": {
     "ats": "ashby",
     "slug": "Kota",
@@ -65,6 +71,12 @@
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
   },
+  "ashby:endra": {
+    "ats": "ashby",
+    "slug": "endra",
+    "count": 2,
+    "lastSeen": "2026-11-29T14:55:43.044Z"
+  },
   "ashby:fleek": {
     "ats": "ashby",
     "slug": "fleek",
@@ -104,8 +116,8 @@
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
     "slug": "harmonic-security-inc",
-    "count": 2,
-    "lastSeen": "2026-11-18T12:35:56.715Z"
+    "count": 3,
+    "lastSeen": "2026-11-29T14:55:43.044Z"
   },
   "ashby:hauler-hero": {
     "ats": "ashby",
@@ -116,8 +128,8 @@
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
     "slug": "heidihealth.com.au",
-    "count": 2,
-    "lastSeen": "2026-11-27T15:59:52.645Z"
+    "count": 3,
+    "lastSeen": "2026-11-29T14:55:43.044Z"
   },
   "ashby:hozah": {
     "ats": "ashby",
@@ -356,8 +368,8 @@
   "greenhouse:okta": {
     "ats": "greenhouse",
     "slug": "okta",
-    "count": 41,
-    "lastSeen": "2026-11-28T14:56:56.439Z"
+    "count": 45,
+    "lastSeen": "2026-11-29T14:55:43.044Z"
   },
   "greenhouse:sayari": {
     "ats": "greenhouse",
@@ -434,8 +446,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 24,
-    "lastSeen": "2026-11-28T14:56:56.439Z"
+    "count": 25,
+    "lastSeen": "2026-11-29T14:55:43.044Z"
   },
   "lever:spotify": {
     "ats": "lever",
