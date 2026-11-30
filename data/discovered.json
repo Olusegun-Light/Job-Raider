@@ -2,8 +2,8 @@
   "ashby:Clera": {
     "ats": "ashby",
     "slug": "Clera",
-    "count": 5,
-    "lastSeen": "2026-11-27T15:59:52.645Z"
+    "count": 6,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "ashby:GetYourGuide": {
     "ats": "ashby",
@@ -50,8 +50,8 @@
   "ashby:clera": {
     "ats": "ashby",
     "slug": "clera",
-    "count": 4,
-    "lastSeen": "2026-11-27T15:59:52.645Z"
+    "count": 5,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "ashby:clickup": {
     "ats": "ashby",
@@ -116,8 +116,8 @@
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
     "slug": "harmonic-security-inc",
-    "count": 3,
-    "lastSeen": "2026-11-29T14:55:43.044Z"
+    "count": 4,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "ashby:hauler-hero": {
     "ats": "ashby",
@@ -227,6 +227,12 @@
     "count": 5,
     "lastSeen": "2026-11-27T15:59:52.645Z"
   },
+  "ashby:superhuman%20platform%20inc": {
+    "ats": "ashby",
+    "slug": "superhuman%20platform%20inc",
+    "count": 1,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
+  },
   "ashby:taktile": {
     "ats": "ashby",
     "slug": "taktile",
@@ -250,6 +256,12 @@
     "slug": "vega",
     "count": 1,
     "lastSeen": "2026-11-19T15:06:49.828Z"
+  },
+  "ashby:vinny": {
+    "ats": "ashby",
+    "slug": "vinny",
+    "count": 1,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "ashby:xyz-reality": {
     "ats": "ashby",
@@ -280,6 +292,12 @@
     "slug": "braze",
     "count": 3,
     "lastSeen": "2026-11-18T12:35:56.715Z"
+  },
+  "greenhouse:canonical_managed_posts": {
+    "ats": "greenhouse",
+    "slug": "canonical_managed_posts",
+    "count": 1,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "greenhouse:cloudflare": {
     "ats": "greenhouse",
@@ -341,6 +359,12 @@
     "count": 4,
     "lastSeen": "2026-11-20T14:47:33.425Z"
   },
+  "greenhouse:mongodb": {
+    "ats": "greenhouse",
+    "slug": "mongodb",
+    "count": 1,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
+  },
   "greenhouse:monks": {
     "ats": "greenhouse",
     "slug": "monks",
@@ -368,8 +392,8 @@
   "greenhouse:okta": {
     "ats": "greenhouse",
     "slug": "okta",
-    "count": 45,
-    "lastSeen": "2026-11-29T14:55:43.044Z"
+    "count": 53,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "greenhouse:sayari": {
     "ats": "greenhouse",
@@ -428,8 +452,8 @@
   "greenhouse:vercel": {
     "ats": "greenhouse",
     "slug": "vercel",
-    "count": 4,
-    "lastSeen": "2026-11-24T16:52:41.901Z"
+    "count": 5,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "lever:coderio": {
     "ats": "lever",
@@ -446,8 +470,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 25,
-    "lastSeen": "2026-11-29T14:55:43.044Z"
+    "count": 26,
+    "lastSeen": "2026-11-30T18:08:33.671Z"
   },
   "lever:spotify": {
     "ats": "lever",
