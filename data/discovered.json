@@ -2,8 +2,8 @@
   "ashby:Clera": {
     "ats": "ashby",
     "slug": "Clera",
-    "count": 6,
-    "lastSeen": "2026-11-30T18:08:33.671Z"
+    "count": 7,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "ashby:GetYourGuide": {
     "ats": "ashby",
@@ -28,6 +28,12 @@
     "slug": "Snyk",
     "count": 2,
     "lastSeen": "2026-11-21T14:03:36.467Z"
+  },
+  "ashby:Superhuman%20Platform%20Inc": {
+    "ats": "ashby",
+    "slug": "Superhuman%20Platform%20Inc",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "ashby:actcareers": {
     "ats": "ashby",
@@ -113,6 +119,12 @@
     "count": 2,
     "lastSeen": "2026-11-19T15:06:49.828Z"
   },
+  "ashby:griffin": {
+    "ats": "ashby",
+    "slug": "griffin",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
     "slug": "harmonic-security-inc",
@@ -173,11 +185,23 @@
     "count": 3,
     "lastSeen": "2026-11-18T12:35:56.715Z"
   },
+  "ashby:mistral.ai": {
+    "ats": "ashby",
+    "slug": "mistral.ai",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
   "ashby:monumental": {
     "ats": "ashby",
     "slug": "monumental",
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
+  },
+  "ashby:moreta": {
+    "ats": "ashby",
+    "slug": "moreta",
+    "count": 2,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "ashby:notabene": {
     "ats": "ashby",
@@ -284,20 +308,32 @@
   "greenhouse:aircallioinc": {
     "ats": "greenhouse",
     "slug": "aircallioinc",
-    "count": 2,
-    "lastSeen": "2026-11-18T12:35:56.715Z"
+    "count": 3,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:altanaai": {
+    "ats": "greenhouse",
+    "slug": "altanaai",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:artefactlinkedin": {
+    "ats": "greenhouse",
+    "slug": "artefactlinkedin",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 3,
-    "lastSeen": "2026-11-18T12:35:56.715Z"
+    "count": 4,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
     "slug": "canonical_managed_posts",
-    "count": 1,
-    "lastSeen": "2026-11-30T18:08:33.671Z"
+    "count": 3,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "greenhouse:cloudflare": {
     "ats": "greenhouse",
@@ -320,8 +356,14 @@
   "greenhouse:fanaticsfbg": {
     "ats": "greenhouse",
     "slug": "fanaticsfbg",
-    "count": 5,
-    "lastSeen": "2026-11-18T12:35:56.715Z"
+    "count": 6,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:flex": {
+    "ats": "greenhouse",
+    "slug": "flex",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "greenhouse:flexport": {
     "ats": "greenhouse",
@@ -392,8 +434,20 @@
   "greenhouse:okta": {
     "ats": "greenhouse",
     "slug": "okta",
-    "count": 53,
-    "lastSeen": "2026-11-30T18:08:33.671Z"
+    "count": 62,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:pallet": {
+    "ats": "greenhouse",
+    "slug": "pallet",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:remotecom": {
+    "ats": "greenhouse",
+    "slug": "remotecom",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "greenhouse:sayari": {
     "ats": "greenhouse",
@@ -406,6 +460,12 @@
     "slug": "scaleai",
     "count": 1,
     "lastSeen": "2026-11-23T17:11:19.973Z"
+  },
+  "greenhouse:smartsheet": {
+    "ats": "greenhouse",
+    "slug": "smartsheet",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "greenhouse:speechify": {
     "ats": "greenhouse",
@@ -452,8 +512,8 @@
   "greenhouse:vercel": {
     "ats": "greenhouse",
     "slug": "vercel",
-    "count": 5,
-    "lastSeen": "2026-11-30T18:08:33.671Z"
+    "count": 6,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "lever:coderio": {
     "ats": "lever",
@@ -467,11 +527,17 @@
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
   },
+  "lever:freiheit-2": {
+    "ats": "lever",
+    "slug": "freiheit-2",
+    "count": 1,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 26,
-    "lastSeen": "2026-11-30T18:08:33.671Z"
+    "count": 31,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   },
   "lever:spotify": {
     "ats": "lever",
@@ -482,7 +548,7 @@
   "lever:teamsnap": {
     "ats": "lever",
     "slug": "teamsnap",
-    "count": 1,
-    "lastSeen": "2026-11-19T15:06:49.828Z"
+    "count": 2,
+    "lastSeen": "2026-12-02T00:59:21.211Z"
   }
 }
