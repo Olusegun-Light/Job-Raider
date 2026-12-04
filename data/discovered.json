@@ -53,6 +53,12 @@
     "count": 1,
     "lastSeen": "2026-12-03T06:05:51.134Z"
   },
+  "ashby:bliro": {
+    "ats": "ashby",
+    "slug": "bliro",
+    "count": 1,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
+  },
   "ashby:blp-digital": {
     "ats": "ashby",
     "slug": "blp-digital",
@@ -134,8 +140,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 1,
-    "lastSeen": "2026-12-02T00:59:21.211Z"
+    "count": 2,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -239,6 +245,12 @@
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
   },
+  "ashby:projectsbyif": {
+    "ats": "ashby",
+    "slug": "projectsbyif",
+    "count": 1,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
+  },
   "ashby:quo": {
     "ats": "ashby",
     "slug": "quo",
@@ -272,8 +284,8 @@
   "ashby:superhuman%20platform%20inc": {
     "ats": "ashby",
     "slug": "superhuman%20platform%20inc",
-    "count": 2,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 3,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
   },
   "ashby:taktile": {
     "ats": "ashby",
@@ -377,6 +389,12 @@
     "count": 7,
     "lastSeen": "2026-12-03T06:05:51.134Z"
   },
+  "greenhouse:fanduel": {
+    "ats": "greenhouse",
+    "slug": "fanduel",
+    "count": 1,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
+  },
   "greenhouse:flex": {
     "ats": "greenhouse",
     "slug": "flex",
@@ -452,8 +470,8 @@
   "greenhouse:okta": {
     "ats": "greenhouse",
     "slug": "okta",
-    "count": 65,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 68,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
   },
   "greenhouse:pallet": {
     "ats": "greenhouse",
@@ -530,8 +548,8 @@
   "greenhouse:vercel": {
     "ats": "greenhouse",
     "slug": "vercel",
-    "count": 6,
-    "lastSeen": "2026-12-02T00:59:21.211Z"
+    "count": 7,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
   },
   "lever:coderio": {
     "ats": "lever",
@@ -554,8 +572,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 33,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 34,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
   },
   "lever:spotify": {
     "ats": "lever",
@@ -566,8 +584,8 @@
   "lever:spreetail": {
     "ats": "lever",
     "slug": "spreetail",
-    "count": 3,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 4,
+    "lastSeen": "2026-12-04T14:14:17.860Z"
   },
   "lever:teamsnap": {
     "ats": "lever",
