@@ -95,6 +95,12 @@
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
   },
+  "ashby:doctolib": {
+    "ats": "ashby",
+    "slug": "doctolib",
+    "count": 1,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
+  },
   "ashby:endra": {
     "ats": "ashby",
     "slug": "endra",
@@ -140,8 +146,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 5,
-    "lastSeen": "2026-12-06T15:05:44.058Z"
+    "count": 7,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -232,6 +238,12 @@
     "slug": "notabene",
     "count": 8,
     "lastSeen": "2026-11-20T14:47:33.425Z"
+  },
+  "ashby:onebrief": {
+    "ats": "ashby",
+    "slug": "onebrief",
+    "count": 1,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
   },
   "ashby:onhires": {
     "ats": "ashby",
@@ -509,6 +521,12 @@
     "count": 1,
     "lastSeen": "2026-12-05T15:05:58.221Z"
   },
+  "greenhouse:pvminc": {
+    "ats": "greenhouse",
+    "slug": "pvminc",
+    "count": 1,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
+  },
   "greenhouse:remotecom": {
     "ats": "greenhouse",
     "slug": "remotecom",
@@ -578,8 +596,14 @@
   "greenhouse:vercel": {
     "ats": "greenhouse",
     "slug": "vercel",
-    "count": 10,
-    "lastSeen": "2026-12-06T15:05:44.058Z"
+    "count": 11,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
+  },
+  "lever:bhg-inc": {
+    "ats": "lever",
+    "slug": "bhg-inc",
+    "count": 3,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
   },
   "lever:coderio": {
     "ats": "lever",
@@ -602,8 +626,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 34,
-    "lastSeen": "2026-12-04T14:14:17.860Z"
+    "count": 35,
+    "lastSeen": "2026-12-07T18:14:59.678Z"
   },
   "lever:spotify": {
     "ats": "lever",

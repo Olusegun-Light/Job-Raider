@@ -274,6 +274,11 @@
     "title": "Full Stack Software Engineer (Node.js / React Native / ...",
     "company": "google.com"
   },
+  "58fa06d6da9ca08b": {
+    "firstSeen": "2026-12-07T18:14:59.678Z",
+    "title": "Backend Engineer @ Clera",
+    "company": "google.com"
+  },
   "59b2cf6fa76e347a": {
     "firstSeen": "2026-12-04T14:14:17.860Z",
     "title": "Senior Backend Engineer (Node.js / GCP) - Isla",
@@ -353,6 +358,11 @@
     "firstSeen": "2026-12-02T00:59:21.211Z",
     "title": "Senior Software Engineer, Backend Java/Kotlin - REMOTE",
     "company": "fanaticsfbg"
+  },
+  "76c7ca2fe951de8e": {
+    "firstSeen": "2026-12-07T18:14:59.678Z",
+    "title": "Senior Software Engineer in Test",
+    "company": "google.com"
   },
   "77d4c37822b0eeff": {
     "firstSeen": "2026-11-21T14:03:36.467Z",
@@ -458,6 +468,11 @@
     "firstSeen": "2026-11-21T14:03:36.467Z",
     "title": "Senior Backend Engineer, Real-time Data",
     "company": "Clera"
+  },
+  "94f48b0f00d6fcf4": {
+    "firstSeen": "2026-12-07T18:14:59.678Z",
+    "title": "Senior Software Engineer in Test",
+    "company": "google.com"
   },
   "9578b58ae833dde6": {
     "firstSeen": "2026-11-29T14:55:43.044Z",
@@ -614,6 +629,11 @@
     "title": "Job Application for Senior Software Engineer at Minitab",
     "company": "google.com"
   },
+  "c6a1d8537294110f": {
+    "firstSeen": "2026-12-07T18:14:59.678Z",
+    "title": "Software Engineer (Node.js/TypeScript)",
+    "company": "usercentrics"
+  },
   "c87c2d2e5f47ca3c": {
     "firstSeen": "2026-11-27T15:59:52.645Z",
     "title": "Full Stack Software Engineer (Node.js / React Native / ...",
@@ -738,5 +758,10 @@
     "firstSeen": "2026-11-25T16:41:12.754Z",
     "title": "Senior Software Engineer in Test",
     "company": "google.com"
+  },
+  "ff19942f76f8b682": {
+    "firstSeen": "2026-12-07T18:14:59.678Z",
+    "title": "Senior Software Engineer - Platform InfraSec | Canada | Remote",
+    "company": "Grafana Labs"
   }
 }
