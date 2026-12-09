@@ -152,8 +152,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 8,
-    "lastSeen": "2026-12-08T17:34:26.540Z"
+    "count": 10,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -170,8 +170,8 @@
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
     "slug": "heidihealth.com.au",
-    "count": 4,
-    "lastSeen": "2026-12-08T17:34:26.540Z"
+    "count": 5,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "ashby:hozah": {
     "ats": "ashby",
@@ -275,6 +275,12 @@
     "count": 1,
     "lastSeen": "2026-12-04T14:14:17.860Z"
   },
+  "ashby:qorelo": {
+    "ats": "ashby",
+    "slug": "qorelo",
+    "count": 1,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
+  },
   "ashby:quo": {
     "ats": "ashby",
     "slug": "quo",
@@ -296,8 +302,8 @@
   "ashby:sparta-commodities": {
     "ats": "ashby",
     "slug": "sparta-commodities",
-    "count": 1,
-    "lastSeen": "2026-11-19T15:06:49.828Z"
+    "count": 2,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "ashby:speak": {
     "ats": "ashby",
@@ -404,8 +410,14 @@
   "greenhouse:cloudflare": {
     "ats": "greenhouse",
     "slug": "cloudflare",
-    "count": 13,
-    "lastSeen": "2026-11-27T15:59:52.645Z"
+    "count": 14,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
+  },
+  "greenhouse:coupang": {
+    "ats": "greenhouse",
+    "slug": "coupang",
+    "count": 1,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "greenhouse:dataiku": {
     "ats": "greenhouse",
@@ -440,14 +452,20 @@
   "greenhouse:flexport": {
     "ats": "greenhouse",
     "slug": "flexport",
-    "count": 2,
-    "lastSeen": "2026-11-25T16:41:12.754Z"
+    "count": 3,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "greenhouse:gitlab": {
     "ats": "greenhouse",
     "slug": "gitlab",
+    "count": 2,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
+  },
+  "greenhouse:goodsservices": {
+    "ats": "greenhouse",
+    "slug": "goodsservices",
     "count": 1,
-    "lastSeen": "2026-11-19T15:06:49.828Z"
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "greenhouse:grafanalabs": {
     "ats": "greenhouse",
@@ -512,8 +530,8 @@
   "greenhouse:okta": {
     "ats": "greenhouse",
     "slug": "okta",
-    "count": 81,
-    "lastSeen": "2026-12-08T17:34:26.540Z"
+    "count": 84,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "greenhouse:pallet": {
     "ats": "greenhouse",
@@ -538,6 +556,12 @@
     "slug": "remotecom",
     "count": 1,
     "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:remotepeople": {
+    "ats": "greenhouse",
+    "slug": "remotepeople",
+    "count": 1,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "greenhouse:sayari": {
     "ats": "greenhouse",
@@ -602,8 +626,8 @@
   "greenhouse:vercel": {
     "ats": "greenhouse",
     "slug": "vercel",
-    "count": 13,
-    "lastSeen": "2026-12-08T17:34:26.540Z"
+    "count": 15,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "lever:bhg-inc": {
     "ats": "lever",
@@ -632,8 +656,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 40,
-    "lastSeen": "2026-12-08T17:34:26.540Z"
+    "count": 42,
+    "lastSeen": "2026-12-09T19:52:46.217Z"
   },
   "lever:spotify": {
     "ats": "lever",
