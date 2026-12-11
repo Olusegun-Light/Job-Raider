@@ -2,8 +2,8 @@
   "ashby:Clera": {
     "ats": "ashby",
     "slug": "Clera",
-    "count": 9,
-    "lastSeen": "2026-12-10T21:52:53.593Z"
+    "count": 11,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
   },
   "ashby:GetYourGuide": {
     "ats": "ashby",
@@ -170,8 +170,8 @@
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
     "slug": "heidihealth.com.au",
-    "count": 6,
-    "lastSeen": "2026-12-10T21:52:53.593Z"
+    "count": 7,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
   },
   "ashby:hozah": {
     "ats": "ashby",
@@ -188,8 +188,8 @@
   "ashby:kaluza": {
     "ats": "ashby",
     "slug": "kaluza",
-    "count": 6,
-    "lastSeen": "2026-12-10T21:52:53.593Z"
+    "count": 7,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
   },
   "ashby:kraken.com": {
     "ats": "ashby",
@@ -383,6 +383,12 @@
     "count": 1,
     "lastSeen": "2026-12-02T00:59:21.211Z"
   },
+  "greenhouse:anthropic": {
+    "ats": "greenhouse",
+    "slug": "anthropic",
+    "count": 1,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
+  },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
     "slug": "artefactlinkedin",
@@ -430,6 +436,12 @@
     "slug": "deliveroo",
     "count": 2,
     "lastSeen": "2026-11-20T14:47:33.425Z"
+  },
+  "greenhouse:dwelly": {
+    "ats": "greenhouse",
+    "slug": "dwelly",
+    "count": 1,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
   },
   "greenhouse:fanaticsfbg": {
     "ats": "greenhouse",
@@ -575,11 +587,23 @@
     "count": 3,
     "lastSeen": "2026-12-03T06:05:51.134Z"
   },
+  "greenhouse:scopely": {
+    "ats": "greenhouse",
+    "slug": "scopely",
+    "count": 1,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
+  },
   "greenhouse:smartsheet": {
     "ats": "greenhouse",
     "slug": "smartsheet",
     "count": 2,
     "lastSeen": "2026-12-03T06:05:51.134Z"
+  },
+  "greenhouse:smartsheetjobads": {
+    "ats": "greenhouse",
+    "slug": "smartsheetjobads",
+    "count": 1,
+    "lastSeen": "2026-12-11T22:47:02.056Z"
   },
   "greenhouse:speechify": {
     "ats": "greenhouse",
