@@ -152,8 +152,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 10,
-    "lastSeen": "2026-12-09T19:52:46.217Z"
+    "count": 12,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -170,8 +170,8 @@
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
     "slug": "heidihealth.com.au",
-    "count": 7,
-    "lastSeen": "2026-12-11T22:47:02.056Z"
+    "count": 8,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "ashby:hozah": {
     "ats": "ashby",
@@ -374,8 +374,8 @@
   "greenhouse:aircallioinc": {
     "ats": "greenhouse",
     "slug": "aircallioinc",
-    "count": 8,
-    "lastSeen": "2026-12-06T15:05:44.058Z"
+    "count": 9,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:altanaai": {
     "ats": "greenhouse",
@@ -386,8 +386,8 @@
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 1,
-    "lastSeen": "2026-12-11T22:47:02.056Z"
+    "count": 2,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -434,14 +434,14 @@
   "greenhouse:deliveroo": {
     "ats": "greenhouse",
     "slug": "deliveroo",
-    "count": 2,
-    "lastSeen": "2026-11-20T14:47:33.425Z"
+    "count": 3,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:dwelly": {
     "ats": "greenhouse",
     "slug": "dwelly",
-    "count": 1,
-    "lastSeen": "2026-12-11T22:47:02.056Z"
+    "count": 2,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:fanaticsfbg": {
     "ats": "greenhouse",
@@ -470,8 +470,8 @@
   "greenhouse:gitlab": {
     "ats": "greenhouse",
     "slug": "gitlab",
-    "count": 2,
-    "lastSeen": "2026-12-09T19:52:46.217Z"
+    "count": 3,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:goodsservices": {
     "ats": "greenhouse",
@@ -590,8 +590,8 @@
   "greenhouse:scopely": {
     "ats": "greenhouse",
     "slug": "scopely",
-    "count": 1,
-    "lastSeen": "2026-12-11T22:47:02.056Z"
+    "count": 2,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:smartsheet": {
     "ats": "greenhouse",
@@ -602,8 +602,8 @@
   "greenhouse:smartsheetjobads": {
     "ats": "greenhouse",
     "slug": "smartsheetjobads",
-    "count": 1,
-    "lastSeen": "2026-12-11T22:47:02.056Z"
+    "count": 4,
+    "lastSeen": "2026-12-12T21:28:14.358Z"
   },
   "greenhouse:speechify": {
     "ats": "greenhouse",
