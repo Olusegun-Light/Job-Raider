@@ -2,8 +2,8 @@
   "ashby:Clera": {
     "ats": "ashby",
     "slug": "Clera",
-    "count": 11,
-    "lastSeen": "2026-12-11T22:47:02.056Z"
+    "count": 12,
+    "lastSeen": "2026-12-13T20:48:24.748Z"
   },
   "ashby:GetYourGuide": {
     "ats": "ashby",
@@ -170,8 +170,8 @@
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
     "slug": "heidihealth.com.au",
-    "count": 8,
-    "lastSeen": "2026-12-12T21:28:14.358Z"
+    "count": 9,
+    "lastSeen": "2026-12-13T20:48:24.748Z"
   },
   "ashby:hozah": {
     "ats": "ashby",
@@ -386,8 +386,8 @@
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 2,
-    "lastSeen": "2026-12-12T21:28:14.358Z"
+    "count": 3,
+    "lastSeen": "2026-12-13T20:48:24.748Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -442,6 +442,12 @@
     "slug": "dwelly",
     "count": 2,
     "lastSeen": "2026-12-12T21:28:14.358Z"
+  },
+  "greenhouse:eucalyptus": {
+    "ats": "greenhouse",
+    "slug": "eucalyptus",
+    "count": 1,
+    "lastSeen": "2026-12-13T20:48:24.748Z"
   },
   "greenhouse:fanaticsfbg": {
     "ats": "greenhouse",
@@ -506,8 +512,8 @@
   "greenhouse:mirakllabs": {
     "ats": "greenhouse",
     "slug": "mirakllabs",
-    "count": 1,
-    "lastSeen": "2026-12-05T15:05:58.221Z"
+    "count": 2,
+    "lastSeen": "2026-12-13T20:48:24.748Z"
   },
   "greenhouse:mongodb": {
     "ats": "greenhouse",
@@ -682,6 +688,12 @@
     "slug": "jobgether",
     "count": 42,
     "lastSeen": "2026-12-09T19:52:46.217Z"
+  },
+  "lever:logz": {
+    "ats": "lever",
+    "slug": "logz",
+    "count": 1,
+    "lastSeen": "2026-12-13T20:48:24.748Z"
   },
   "lever:sonarsource": {
     "ats": "lever",
