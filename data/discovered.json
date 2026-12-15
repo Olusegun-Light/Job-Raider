@@ -2,14 +2,14 @@
   "ashby:Clera": {
     "ats": "ashby",
     "slug": "Clera",
-    "count": 12,
-    "lastSeen": "2026-12-13T20:48:24.748Z"
+    "count": 13,
+    "lastSeen": "2026-12-15T00:16:43.487Z"
   },
   "ashby:GetYourGuide": {
     "ats": "ashby",
     "slug": "GetYourGuide",
-    "count": 1,
-    "lastSeen": "2026-11-29T14:55:43.044Z"
+    "count": 2,
+    "lastSeen": "2026-12-15T00:16:43.487Z"
   },
   "ashby:InscribeAI": {
     "ats": "ashby",
@@ -28,6 +28,12 @@
     "slug": "Payward",
     "count": 1,
     "lastSeen": "2026-12-03T06:05:51.134Z"
+  },
+  "ashby:Perk": {
+    "ats": "ashby",
+    "slug": "Perk",
+    "count": 1,
+    "lastSeen": "2026-12-15T00:16:43.487Z"
   },
   "ashby:SignalFire": {
     "ats": "ashby",
@@ -106,6 +112,12 @@
     "slug": "doctolib",
     "count": 1,
     "lastSeen": "2026-12-07T18:14:59.678Z"
+  },
+  "ashby:encord": {
+    "ats": "ashby",
+    "slug": "encord",
+    "count": 1,
+    "lastSeen": "2026-12-15T00:16:43.487Z"
   },
   "ashby:endra": {
     "ats": "ashby",
@@ -503,6 +515,12 @@
     "count": 2,
     "lastSeen": "2026-11-20T14:47:33.425Z"
   },
+  "greenhouse:metropolis": {
+    "ats": "greenhouse",
+    "slug": "metropolis",
+    "count": 1,
+    "lastSeen": "2026-12-15T00:16:43.487Z"
+  },
   "greenhouse:minitab": {
     "ats": "greenhouse",
     "slug": "minitab",
@@ -692,8 +710,8 @@
   "lever:logz": {
     "ats": "lever",
     "slug": "logz",
-    "count": 1,
-    "lastSeen": "2026-12-13T20:48:24.748Z"
+    "count": 3,
+    "lastSeen": "2026-12-15T00:16:43.487Z"
   },
   "lever:sonarsource": {
     "ats": "lever",
