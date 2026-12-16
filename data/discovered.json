@@ -8,8 +8,8 @@
   "ashby:GetYourGuide": {
     "ats": "ashby",
     "slug": "GetYourGuide",
-    "count": 3,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 4,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "ashby:InscribeAI": {
     "ats": "ashby",
@@ -62,8 +62,8 @@
   "ashby:almedia": {
     "ats": "ashby",
     "slug": "almedia",
-    "count": 1,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 2,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "ashby:atominvest": {
     "ats": "ashby",
@@ -98,8 +98,8 @@
   "ashby:clickhouse": {
     "ats": "ashby",
     "slug": "clickhouse",
-    "count": 6,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 16,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "ashby:clickup": {
     "ats": "ashby",
@@ -194,8 +194,8 @@
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
     "slug": "heidihealth.com.au",
-    "count": 10,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 11,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "ashby:hozah": {
     "ats": "ashby",
@@ -344,8 +344,8 @@
   "ashby:taktile": {
     "ats": "ashby",
     "slug": "taktile",
-    "count": 6,
-    "lastSeen": "2026-11-18T12:35:56.715Z"
+    "count": 7,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "ashby:teton": {
     "ats": "ashby",
@@ -376,6 +376,12 @@
     "slug": "vinny",
     "count": 1,
     "lastSeen": "2026-11-30T18:08:33.671Z"
+  },
+  "ashby:wetravel": {
+    "ats": "ashby",
+    "slug": "wetravel",
+    "count": 1,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "ashby:xyz-reality": {
     "ats": "ashby",
@@ -410,8 +416,8 @@
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 4,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 5,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -428,8 +434,8 @@
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 8,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 11,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -620,8 +626,8 @@
   "greenhouse:scaleai": {
     "ats": "greenhouse",
     "slug": "scaleai",
-    "count": 3,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 4,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "greenhouse:scopely": {
     "ats": "greenhouse",
@@ -716,8 +722,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 45,
-    "lastSeen": "2026-12-16T01:50:21.418Z"
+    "count": 52,
+    "lastSeen": "2026-12-16T16:39:10.127Z"
   },
   "lever:logz": {
     "ats": "lever",
