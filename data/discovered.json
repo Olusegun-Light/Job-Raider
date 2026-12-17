@@ -98,8 +98,8 @@
   "ashby:clickhouse": {
     "ats": "ashby",
     "slug": "clickhouse",
-    "count": 16,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 23,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
   },
   "ashby:clickup": {
     "ats": "ashby",
@@ -344,8 +344,8 @@
   "ashby:taktile": {
     "ats": "ashby",
     "slug": "taktile",
-    "count": 7,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 8,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
   },
   "ashby:teton": {
     "ats": "ashby",
@@ -596,8 +596,8 @@
   "greenhouse:poppulo": {
     "ats": "greenhouse",
     "slug": "poppulo",
-    "count": 1,
-    "lastSeen": "2026-12-05T15:05:58.221Z"
+    "count": 2,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
   },
   "greenhouse:pvminc": {
     "ats": "greenhouse",
@@ -626,8 +626,8 @@
   "greenhouse:scaleai": {
     "ats": "greenhouse",
     "slug": "scaleai",
-    "count": 4,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 5,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
   },
   "greenhouse:scopely": {
     "ats": "greenhouse",
@@ -638,8 +638,8 @@
   "greenhouse:smartsheet": {
     "ats": "greenhouse",
     "slug": "smartsheet",
-    "count": 2,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 3,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
   },
   "greenhouse:smartsheetjobads": {
     "ats": "greenhouse",
@@ -707,6 +707,12 @@
     "count": 2,
     "lastSeen": "2026-11-18T12:35:56.715Z"
   },
+  "lever:coinmarketcap": {
+    "ats": "lever",
+    "slug": "coinmarketcap",
+    "count": 1,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
+  },
   "lever:entrata": {
     "ats": "lever",
     "slug": "entrata",
@@ -722,8 +728,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 52,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 56,
+    "lastSeen": "2026-12-17T12:15:37.356Z"
   },
   "lever:logz": {
     "ats": "lever",
