@@ -8,8 +8,8 @@
   "ashby:GetYourGuide": {
     "ats": "ashby",
     "slug": "GetYourGuide",
-    "count": 4,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 5,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
   },
   "ashby:InscribeAI": {
     "ats": "ashby",
@@ -230,8 +230,8 @@
   "ashby:kraken.com": {
     "ats": "ashby",
     "slug": "kraken.com",
-    "count": 2,
-    "lastSeen": "2026-11-28T14:56:56.439Z"
+    "count": 3,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
   },
   "ashby:krakentech": {
     "ats": "ashby",
@@ -290,8 +290,8 @@
   "ashby:onhires": {
     "ats": "ashby",
     "slug": "onhires",
-    "count": 1,
-    "lastSeen": "2026-12-03T06:05:51.134Z"
+    "count": 7,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
   },
   "ashby:pleo": {
     "ats": "ashby",
@@ -365,6 +365,12 @@
     "count": 1,
     "lastSeen": "2026-11-28T14:56:56.439Z"
   },
+  "ashby:trm-labs": {
+    "ats": "ashby",
+    "slug": "trm-labs",
+    "count": 1,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
+  },
   "ashby:true-talent-solutions-partners": {
     "ats": "ashby",
     "slug": "true-talent-solutions-partners",
@@ -413,6 +419,12 @@
     "count": 2,
     "lastSeen": "2026-11-25T16:41:12.754Z"
   },
+  "greenhouse:agoda": {
+    "ats": "greenhouse",
+    "slug": "agoda",
+    "count": 1,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
+  },
   "greenhouse:aircallioinc": {
     "ats": "greenhouse",
     "slug": "aircallioinc",
@@ -436,6 +448,12 @@
     "slug": "artefactlinkedin",
     "count": 1,
     "lastSeen": "2026-12-02T00:59:21.211Z"
+  },
+  "greenhouse:autoscout24": {
+    "ats": "greenhouse",
+    "slug": "autoscout24",
+    "count": 1,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
   },
   "greenhouse:boxinc": {
     "ats": "greenhouse",
@@ -464,8 +482,8 @@
   "greenhouse:couchbaseinc": {
     "ats": "greenhouse",
     "slug": "couchbaseinc",
-    "count": 1,
-    "lastSeen": "2026-12-18T11:54:06.195Z"
+    "count": 2,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
   },
   "greenhouse:coupang": {
     "ats": "greenhouse",
@@ -746,8 +764,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 58,
-    "lastSeen": "2026-12-18T11:54:06.195Z"
+    "count": 59,
+    "lastSeen": "2026-12-19T11:24:12.838Z"
   },
   "lever:logz": {
     "ats": "lever",
