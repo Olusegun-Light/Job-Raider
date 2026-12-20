@@ -182,8 +182,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 12,
-    "lastSeen": "2026-12-12T21:28:14.358Z"
+    "count": 14,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -196,6 +196,12 @@
     "slug": "hauler-hero",
     "count": 1,
     "lastSeen": "2026-11-27T15:59:52.645Z"
+  },
+  "ashby:hebbia-ai": {
+    "ats": "ashby",
+    "slug": "hebbia-ai",
+    "count": 1,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "ashby:heidihealth.com.au": {
     "ats": "ashby",
@@ -230,8 +236,8 @@
   "ashby:kraken.com": {
     "ats": "ashby",
     "slug": "kraken.com",
-    "count": 3,
-    "lastSeen": "2026-12-19T11:24:12.838Z"
+    "count": 4,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "ashby:krakentech": {
     "ats": "ashby",
@@ -290,8 +296,8 @@
   "ashby:onhires": {
     "ats": "ashby",
     "slug": "onhires",
-    "count": 7,
-    "lastSeen": "2026-12-19T11:24:12.838Z"
+    "count": 16,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "ashby:pleo": {
     "ats": "ashby",
@@ -422,8 +428,8 @@
   "greenhouse:agoda": {
     "ats": "greenhouse",
     "slug": "agoda",
-    "count": 1,
-    "lastSeen": "2026-12-19T11:24:12.838Z"
+    "count": 2,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "greenhouse:aircallioinc": {
     "ats": "greenhouse",
@@ -437,11 +443,17 @@
     "count": 1,
     "lastSeen": "2026-12-02T00:59:21.211Z"
   },
+  "greenhouse:amperesand": {
+    "ats": "greenhouse",
+    "slug": "amperesand",
+    "count": 1,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
+  },
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 5,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 6,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -464,8 +476,8 @@
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 11,
-    "lastSeen": "2026-12-16T16:39:10.127Z"
+    "count": 12,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -695,6 +707,12 @@
     "count": 2,
     "lastSeen": "2026-11-18T12:35:56.715Z"
   },
+  "greenhouse:tailscale": {
+    "ats": "greenhouse",
+    "slug": "tailscale",
+    "count": 1,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
+  },
   "greenhouse:teravision": {
     "ats": "greenhouse",
     "slug": "teravision",
@@ -764,8 +782,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 59,
-    "lastSeen": "2026-12-19T11:24:12.838Z"
+    "count": 61,
+    "lastSeen": "2026-12-20T11:30:43.806Z"
   },
   "lever:logz": {
     "ats": "lever",
