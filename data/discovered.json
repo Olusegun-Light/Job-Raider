@@ -182,8 +182,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 14,
-    "lastSeen": "2026-12-20T11:30:43.806Z"
+    "count": 16,
+    "lastSeen": "2026-12-21T14:01:55.859Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -446,14 +446,14 @@
   "greenhouse:amperesand": {
     "ats": "greenhouse",
     "slug": "amperesand",
-    "count": 1,
-    "lastSeen": "2026-12-20T11:30:43.806Z"
+    "count": 2,
+    "lastSeen": "2026-12-21T14:01:55.859Z"
   },
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 6,
-    "lastSeen": "2026-12-20T11:30:43.806Z"
+    "count": 7,
+    "lastSeen": "2026-12-21T14:01:55.859Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -476,8 +476,8 @@
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 12,
-    "lastSeen": "2026-12-20T11:30:43.806Z"
+    "count": 15,
+    "lastSeen": "2026-12-21T14:01:55.859Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -574,6 +574,12 @@
     "slug": "hereio",
     "count": 2,
     "lastSeen": "2026-11-27T15:59:52.645Z"
+  },
+  "greenhouse:ketryx": {
+    "ats": "greenhouse",
+    "slug": "ketryx",
+    "count": 1,
+    "lastSeen": "2026-12-21T14:01:55.859Z"
   },
   "greenhouse:mark43": {
     "ats": "greenhouse",
