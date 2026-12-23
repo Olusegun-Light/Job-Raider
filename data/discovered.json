@@ -158,8 +158,8 @@
   "ashby:fullstory": {
     "ats": "ashby",
     "slug": "fullstory",
-    "count": 1,
-    "lastSeen": "2026-12-22T13:22:13.573Z"
+    "count": 2,
+    "lastSeen": "2026-12-23T12:59:44.547Z"
   },
   "ashby:futurefitai": {
     "ats": "ashby",
@@ -194,8 +194,8 @@
   "ashby:griffin": {
     "ats": "ashby",
     "slug": "griffin",
-    "count": 17,
-    "lastSeen": "2026-12-22T13:22:13.573Z"
+    "count": 19,
+    "lastSeen": "2026-12-23T12:59:44.547Z"
   },
   "ashby:harmonic-security-inc": {
     "ats": "ashby",
@@ -479,11 +479,17 @@
     "count": 1,
     "lastSeen": "2026-12-19T11:24:12.838Z"
   },
+  "greenhouse:bitwarden": {
+    "ats": "greenhouse",
+    "slug": "bitwarden",
+    "count": 1,
+    "lastSeen": "2026-12-23T12:59:44.547Z"
+  },
   "greenhouse:boxinc": {
     "ats": "greenhouse",
     "slug": "boxinc",
-    "count": 2,
-    "lastSeen": "2026-12-06T15:05:44.058Z"
+    "count": 3,
+    "lastSeen": "2026-12-23T12:59:44.547Z"
   },
   "greenhouse:braze": {
     "ats": "greenhouse",
@@ -731,6 +737,12 @@
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
   },
+  "greenhouse:stackadapt": {
+    "ats": "greenhouse",
+    "slug": "stackadapt",
+    "count": 1,
+    "lastSeen": "2026-12-23T12:59:44.547Z"
+  },
   "greenhouse:staffbase": {
     "ats": "greenhouse",
     "slug": "staffbase",
@@ -812,8 +824,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 63,
-    "lastSeen": "2026-12-22T13:22:13.573Z"
+    "count": 65,
+    "lastSeen": "2026-12-23T12:59:44.547Z"
   },
   "lever:logz": {
     "ats": "lever",
