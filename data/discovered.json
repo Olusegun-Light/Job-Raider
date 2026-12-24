@@ -293,6 +293,12 @@
     "count": 2,
     "lastSeen": "2026-12-02T00:59:21.211Z"
   },
+  "ashby:neotaste": {
+    "ats": "ashby",
+    "slug": "neotaste",
+    "count": 1,
+    "lastSeen": "2026-12-24T13:07:47.187Z"
+  },
   "ashby:notabene": {
     "ats": "ashby",
     "slug": "notabene",
@@ -488,14 +494,14 @@
   "greenhouse:boxinc": {
     "ats": "greenhouse",
     "slug": "boxinc",
-    "count": 3,
-    "lastSeen": "2026-12-23T12:59:44.547Z"
+    "count": 4,
+    "lastSeen": "2026-12-24T13:07:47.187Z"
   },
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 19,
-    "lastSeen": "2026-12-22T13:22:13.573Z"
+    "count": 21,
+    "lastSeen": "2026-12-24T13:07:47.187Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -632,8 +638,8 @@
   "greenhouse:mongodb": {
     "ats": "greenhouse",
     "slug": "mongodb",
-    "count": 1,
-    "lastSeen": "2026-11-30T18:08:33.671Z"
+    "count": 2,
+    "lastSeen": "2026-12-24T13:07:47.187Z"
   },
   "greenhouse:monks": {
     "ats": "greenhouse",
@@ -797,6 +803,12 @@
     "count": 7,
     "lastSeen": "2026-12-08T17:34:26.540Z"
   },
+  "lever:careology": {
+    "ats": "lever",
+    "slug": "careology",
+    "count": 1,
+    "lastSeen": "2026-12-24T13:07:47.187Z"
+  },
   "lever:coderio": {
     "ats": "lever",
     "slug": "coderio",
@@ -824,8 +836,8 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 65,
-    "lastSeen": "2026-12-23T12:59:44.547Z"
+    "count": 67,
+    "lastSeen": "2026-12-24T13:07:47.187Z"
   },
   "lever:logz": {
     "ats": "lever",
