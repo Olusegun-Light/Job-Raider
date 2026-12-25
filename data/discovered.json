@@ -77,6 +77,12 @@
     "count": 2,
     "lastSeen": "2026-12-16T16:39:10.127Z"
   },
+  "ashby:applied": {
+    "ats": "ashby",
+    "slug": "applied",
+    "count": 2,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
+  },
   "ashby:atominvest": {
     "ats": "ashby",
     "slug": "atominvest",
@@ -118,6 +124,12 @@
     "slug": "clickup",
     "count": 1,
     "lastSeen": "2026-11-22T13:56:45.217Z"
+  },
+  "ashby:cohere": {
+    "ats": "ashby",
+    "slug": "cohere",
+    "count": 2,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "ashby:dex": {
     "ats": "ashby",
@@ -293,6 +305,12 @@
     "count": 2,
     "lastSeen": "2026-12-02T00:59:21.211Z"
   },
+  "ashby:navys": {
+    "ats": "ashby",
+    "slug": "navys",
+    "count": 1,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
+  },
   "ashby:neotaste": {
     "ats": "ashby",
     "slug": "neotaste",
@@ -455,6 +473,12 @@
     "count": 9,
     "lastSeen": "2026-12-12T21:28:14.358Z"
   },
+  "greenhouse:alpaca": {
+    "ats": "greenhouse",
+    "slug": "alpaca",
+    "count": 1,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
+  },
   "greenhouse:altanaai": {
     "ats": "greenhouse",
     "slug": "altanaai",
@@ -470,8 +494,8 @@
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 7,
-    "lastSeen": "2026-12-21T14:01:55.859Z"
+    "count": 8,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -500,8 +524,8 @@
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 21,
-    "lastSeen": "2026-12-24T13:07:47.187Z"
+    "count": 22,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -584,8 +608,8 @@
   "greenhouse:gitlab": {
     "ats": "greenhouse",
     "slug": "gitlab",
-    "count": 3,
-    "lastSeen": "2026-12-12T21:28:14.358Z"
+    "count": 4,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "greenhouse:goodsservices": {
     "ats": "greenhouse",
@@ -728,8 +752,8 @@
   "greenhouse:smartsheet": {
     "ats": "greenhouse",
     "slug": "smartsheet",
-    "count": 3,
-    "lastSeen": "2026-12-17T12:15:37.356Z"
+    "count": 4,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "greenhouse:smartsheetjobads": {
     "ats": "greenhouse",
@@ -836,14 +860,20 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 67,
-    "lastSeen": "2026-12-24T13:07:47.187Z"
+    "count": 68,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "lever:logz": {
     "ats": "lever",
     "slug": "logz",
     "count": 3,
     "lastSeen": "2026-12-15T00:16:43.487Z"
+  },
+  "lever:palantir": {
+    "ats": "lever",
+    "slug": "palantir",
+    "count": 2,
+    "lastSeen": "2026-12-25T12:57:43.095Z"
   },
   "lever:sonarsource": {
     "ats": "lever",
