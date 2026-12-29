@@ -2,8 +2,8 @@
   "ashby:Clera": {
     "ats": "ashby",
     "slug": "Clera",
-    "count": 17,
-    "lastSeen": "2026-12-28T15:25:48.169Z"
+    "count": 18,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "ashby:GetYourGuide": {
     "ats": "ashby",
@@ -116,8 +116,8 @@
   "ashby:clickhouse": {
     "ats": "ashby",
     "slug": "clickhouse",
-    "count": 23,
-    "lastSeen": "2026-12-17T12:15:37.356Z"
+    "count": 29,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "ashby:clickup": {
     "ats": "ashby",
@@ -148,6 +148,12 @@
     "slug": "doctolib",
     "count": 1,
     "lastSeen": "2026-12-07T18:14:59.678Z"
+  },
+  "ashby:ecosia.org": {
+    "ats": "ashby",
+    "slug": "ecosia.org",
+    "count": 2,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "ashby:encord": {
     "ats": "ashby",
@@ -233,6 +239,12 @@
     "count": 11,
     "lastSeen": "2026-12-16T16:39:10.127Z"
   },
+  "ashby:horizon3ai": {
+    "ats": "ashby",
+    "slug": "horizon3ai",
+    "count": 1,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
+  },
   "ashby:hozah": {
     "ats": "ashby",
     "slug": "hozah",
@@ -287,6 +299,12 @@
     "count": 1,
     "lastSeen": "2026-12-05T15:05:58.221Z"
   },
+  "ashby:mindpeak": {
+    "ats": "ashby",
+    "slug": "mindpeak",
+    "count": 1,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
+  },
   "ashby:mistral.ai": {
     "ats": "ashby",
     "slug": "mistral.ai",
@@ -335,6 +353,12 @@
     "count": 16,
     "lastSeen": "2026-12-20T11:30:43.806Z"
   },
+  "ashby:peace": {
+    "ats": "ashby",
+    "slug": "peace",
+    "count": 1,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
+  },
   "ashby:pleo": {
     "ats": "ashby",
     "slug": "pleo",
@@ -346,6 +370,12 @@
     "slug": "polarsteps",
     "count": 1,
     "lastSeen": "2026-11-25T16:41:12.754Z"
+  },
+  "ashby:procurify": {
+    "ats": "ashby",
+    "slug": "procurify",
+    "count": 1,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "ashby:projectsbyif": {
     "ats": "ashby",
@@ -370,6 +400,12 @@
     "slug": "reap",
     "count": 2,
     "lastSeen": "2026-11-23T17:11:19.973Z"
+  },
+  "ashby:ruby-labs": {
+    "ats": "ashby",
+    "slug": "ruby-labs",
+    "count": 3,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "ashby:second-nature": {
     "ats": "ashby",
@@ -416,8 +452,8 @@
   "ashby:true-talent-solutions-partners": {
     "ats": "ashby",
     "slug": "true-talent-solutions-partners",
-    "count": 3,
-    "lastSeen": "2026-12-28T15:25:48.169Z"
+    "count": 5,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "ashby:truemed": {
     "ats": "ashby",
@@ -500,8 +536,8 @@
   "greenhouse:anthropic": {
     "ats": "greenhouse",
     "slug": "anthropic",
-    "count": 8,
-    "lastSeen": "2026-12-25T12:57:43.095Z"
+    "count": 9,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "greenhouse:artefactlinkedin": {
     "ats": "greenhouse",
@@ -554,8 +590,8 @@
   "greenhouse:colemanresearch": {
     "ats": "greenhouse",
     "slug": "colemanresearch",
-    "count": 1,
-    "lastSeen": "2026-12-28T15:25:48.169Z"
+    "count": 2,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "greenhouse:couchbaseinc": {
     "ats": "greenhouse",
@@ -566,8 +602,8 @@
   "greenhouse:coupang": {
     "ats": "greenhouse",
     "slug": "coupang",
-    "count": 1,
-    "lastSeen": "2026-12-09T19:52:46.217Z"
+    "count": 2,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "greenhouse:dataiku": {
     "ats": "greenhouse",
@@ -872,14 +908,20 @@
   "lever:gohighlevel": {
     "ats": "lever",
     "slug": "gohighlevel",
-    "count": 1,
-    "lastSeen": "2026-12-28T15:25:48.169Z"
+    "count": 2,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 68,
-    "lastSeen": "2026-12-25T12:57:43.095Z"
+    "count": 69,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
+  },
+  "lever:loftorbital": {
+    "ats": "lever",
+    "slug": "loftorbital",
+    "count": 2,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   },
   "lever:logz": {
     "ats": "lever",
@@ -920,7 +962,7 @@
   "lever:woven-by-toyota": {
     "ats": "lever",
     "slug": "woven-by-toyota",
-    "count": 1,
-    "lastSeen": "2026-12-28T15:25:48.169Z"
+    "count": 2,
+    "lastSeen": "2026-12-29T14:26:52.126Z"
   }
 }
