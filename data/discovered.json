@@ -287,6 +287,12 @@
     "count": 1,
     "lastSeen": "2026-11-26T16:14:59.567Z"
   },
+  "ashby:legora": {
+    "ats": "ashby",
+    "slug": "legora",
+    "count": 3,
+    "lastSeen": "2026-12-31T13:48:51.751Z"
+  },
   "ashby:lupapets": {
     "ats": "ashby",
     "slug": "lupapets",
@@ -572,8 +578,8 @@
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
     "slug": "canonical_managed_posts",
-    "count": 3,
-    "lastSeen": "2026-12-02T00:59:21.211Z"
+    "count": 4,
+    "lastSeen": "2026-12-31T13:48:51.751Z"
   },
   "greenhouse:chaosindustries": {
     "ats": "greenhouse",
@@ -914,14 +920,14 @@
   "lever:jobgether": {
     "ats": "lever",
     "slug": "jobgether",
-    "count": 70,
-    "lastSeen": "2026-12-30T13:33:55.559Z"
+    "count": 71,
+    "lastSeen": "2026-12-31T13:48:51.751Z"
   },
   "lever:loftorbital": {
     "ats": "lever",
     "slug": "loftorbital",
-    "count": 4,
-    "lastSeen": "2026-12-30T13:33:55.559Z"
+    "count": 5,
+    "lastSeen": "2026-12-31T13:48:51.751Z"
   },
   "lever:logz": {
     "ats": "lever",
