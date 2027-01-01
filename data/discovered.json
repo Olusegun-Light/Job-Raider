@@ -290,8 +290,8 @@
   "ashby:legora": {
     "ats": "ashby",
     "slug": "legora",
-    "count": 3,
-    "lastSeen": "2026-12-31T13:48:51.751Z"
+    "count": 6,
+    "lastSeen": "2027-01-01T14:24:34.828Z"
   },
   "ashby:lupapets": {
     "ats": "ashby",
@@ -406,6 +406,12 @@
     "slug": "reap",
     "count": 2,
     "lastSeen": "2026-11-23T17:11:19.973Z"
+  },
+  "ashby:resend": {
+    "ats": "ashby",
+    "slug": "resend",
+    "count": 1,
+    "lastSeen": "2027-01-01T14:24:34.828Z"
   },
   "ashby:ruby-labs": {
     "ats": "ashby",
@@ -572,8 +578,8 @@
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 22,
-    "lastSeen": "2026-12-25T12:57:43.095Z"
+    "count": 23,
+    "lastSeen": "2027-01-01T14:24:34.828Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -767,6 +773,12 @@
     "count": 3,
     "lastSeen": "2026-12-18T11:54:06.195Z"
   },
+  "greenhouse:proton": {
+    "ats": "greenhouse",
+    "slug": "proton",
+    "count": 1,
+    "lastSeen": "2027-01-01T14:24:34.828Z"
+  },
   "greenhouse:pvminc": {
     "ats": "greenhouse",
     "slug": "pvminc",
@@ -914,8 +926,8 @@
   "lever:gohighlevel": {
     "ats": "lever",
     "slug": "gohighlevel",
-    "count": 2,
-    "lastSeen": "2026-12-29T14:26:52.126Z"
+    "count": 3,
+    "lastSeen": "2027-01-01T14:24:34.828Z"
   },
   "lever:jobgether": {
     "ats": "lever",
