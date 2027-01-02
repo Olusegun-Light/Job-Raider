@@ -578,8 +578,8 @@
   "greenhouse:braze": {
     "ats": "greenhouse",
     "slug": "braze",
-    "count": 23,
-    "lastSeen": "2027-01-01T14:24:34.828Z"
+    "count": 29,
+    "lastSeen": "2027-01-02T12:55:48.476Z"
   },
   "greenhouse:canonical_managed_posts": {
     "ats": "greenhouse",
@@ -776,8 +776,8 @@
   "greenhouse:proton": {
     "ats": "greenhouse",
     "slug": "proton",
-    "count": 1,
-    "lastSeen": "2027-01-01T14:24:34.828Z"
+    "count": 2,
+    "lastSeen": "2027-01-02T12:55:48.476Z"
   },
   "greenhouse:pvminc": {
     "ats": "greenhouse",
@@ -886,6 +886,12 @@
     "slug": "vercel",
     "count": 15,
     "lastSeen": "2026-12-09T19:52:46.217Z"
+  },
+  "greenhouse:xdesign": {
+    "ats": "greenhouse",
+    "slug": "xdesign",
+    "count": 1,
+    "lastSeen": "2027-01-02T12:55:48.476Z"
   },
   "lever:bhg-inc": {
     "ats": "lever",
